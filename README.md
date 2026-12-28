@@ -93,9 +93,13 @@ Je m’intéresse d’abord à la robustesse et aux garanties statistiques des m
   <img src="images/outils/latex.svg" width="48" height="48" alt="LaTeX" title="LaTeX">
   <img src="images/outils/git.svg" width="48" height="48" alt="Git" title="Git">
   <img src="images/outils/github.svg" width="48" height="48" alt="GitHub" title="GitHub">
+  <img src="images/outils/claudecode.svg" width="48" height="48" alt="Claude Code" title="Claude Code">
+  <img src="images/outils/codex.svg" width="48" height="48" alt="Codex" title="Codex">
+  <img src="images/outils/mistral.svg" width="48" height="48" alt="Mistral" title="Mistral">
+  <img src="images/outils/qwen.svg" width="48" height="48" alt="Qwen" title="Qwen">
 </p>
 
-Pour le calcul : OR-Tools. Avec les IA : Claude Code et Codex.
+Pour le calcul : OR-Tools.
 
 **Aussi dans mes projets, développés avec Claude et Codex**
 
