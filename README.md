@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="images/banniere-fixe.svg">
-    <img src="images/banniere.svg" width="100%" alt="Timo Nogier, élève ingénieur à l’ENSAI, parcours recherche. Statistique, optimisation, géométrie des données.">
+    <img src="images/banniere.svg" width="100%" alt="Timo Nogier, élève fonctionnaire à l’ENSAI, parcours recherche. Statistique, optimisation, géométrie des données.">
   </picture>
 </p>
 
