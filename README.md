@@ -15,6 +15,8 @@
 
 Je suis en deuxième année à l’ENSAI, dans le parcours recherche ATPA. Je construis des outils qui rendent les maths manipulables : répartir des communes, retrouver une distribution, dessiner l’enveloppe d’une forme.
 
+Je sais, ce ne sont « que » des maths appliquées. Mais ça reste des maths, et en plus, elles servent à quelque chose.
+
 ## Projets
 
 <table>
