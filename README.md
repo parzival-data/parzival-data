@@ -58,7 +58,7 @@ Je sais, ce ne sont « que » des maths appliquées. Mais ça reste des maths, e
       <p><b>En cours</b> · <a href="https://parzival-data.github.io/parzival-data/#studybet">À essayer sur mon site</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://parzival-data.github.io/parzival-data/#volley"><img src="images/carte-volley.svg" width="100%" alt="Logo de Volley Decision Lab"></a>
+      <a href="https://parzival-data.github.io/parzival-data/#volley"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-volley-fixe.svg"><img src="images/carte-volley.svg" width="100%" alt="Logo de Volley Decision Lab"></picture></a>
       <h3>Volley Decision Lab</h3>
       <p>Aider un staff de volley à préparer un match, en montrant combien de ballons justifient chaque observation. Pour l’instant, les données sont fictives.</p>
       <p><b>En développement</b> · <a href="https://parzival-data.github.io/parzival-data/#volley">À essayer sur mon site</a></p>
