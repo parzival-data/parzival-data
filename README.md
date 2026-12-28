@@ -30,10 +30,10 @@ Je sais, ce ne sont « que » des maths appliquées. Mais ça reste des maths, e
       <p><b>Version 0.5, à l’essai</b> · <a href="https://github.com/parzival-data/memoire-ia">Code public</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/parzival-data/ear-formations-cc"><img src="images/carte-formations.svg" width="100%" alt="Communes reliées à trois lieux de formation, exemple inventé"></a>
+      <a href="https://parzival-data.github.io/ear-formations-cc/"><img src="images/carte-formations.svg" width="100%" alt="Communes reliées à trois lieux de formation, exemple inventé"></a>
       <h3>Formations du recensement</h3>
       <p>Où former les coordonnateurs communaux pour réduire leurs trajets ? Un outil d’optimisation conçu pendant mon stage à l’Insee, avec Python et OR-Tools.</p>
-      <p><b>Stage 2026</b> · <a href="https://github.com/parzival-data/ear-formations-cc">Code public</a></p>
+      <p><b>Stage 2026</b> · <a href="https://parzival-data.github.io/ear-formations-cc/">Ouvrir l’outil</a> · <a href="https://github.com/parzival-data/ear-formations-cc">Code public</a></p>
     </td>
   </tr>
   <tr>
