@@ -1,0 +1,37 @@
+# Dessine chaque nuit le serpent qui parcourt les contributions, dans la branche « output ».
+name: Serpent d'activité
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/serpent.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: serpent
+
+jobs:
+  dessiner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/serpent-clair.svg?color_snake=#ff874d&color_dots=#ebe6fb,#cbb9f5,#a487ea,#6f4fd0,#2a1a6e
+            dist/serpent-sombre.svg?color_snake=#ff874d&color_dots=#221a45,#4a3a9a,#6f5ad0,#9d89ee,#d9ccff
+      - name: Publier les images
+        env:
+          JETON: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git add serpent-clair.svg serpent-sombre.svg
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Mettre à jour le serpent"
+          git push -q -f "https://x-access-token:${JETON}@github.com/${GITHUB_REPOSITORY}.git" output
