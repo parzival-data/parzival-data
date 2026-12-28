@@ -26,7 +26,7 @@ Je sais, ce ne sont « que » des maths appliquées. Mais ça reste des maths, e
     <td width="50%" valign="top">
       <a href="https://github.com/parzival-data/memoire-ia"><img src="images/carte-memoire.svg" width="100%" alt="Logo de Mémoire IA"></a>
       <h3>Mémoire IA</h3>
-      <p>Une mémoire de projet en Markdown pour Claude, Codex et les autres IA. Quand une décision change, elle signale les notes à relire. Développée avec Claude et Codex.</p>
+      <p>Une mémoire de projet en Markdown pour Claude, Codex et les autres IA. Quand une décision change, elle signale les notes à relire.</p>
       <p><b>Version 0.5, à l’essai</b> · <a href="https://github.com/parzival-data/memoire-ia">Code public</a></p>
     </td>
     <td width="50%" valign="top">
@@ -60,7 +60,7 @@ Je sais, ce ne sont « que » des maths appliquées. Mais ça reste des maths, e
     <td width="50%" valign="top">
       <a href="https://parzival-data.github.io/parzival-data/#volley"><img src="images/carte-volley.svg" width="100%" alt="Logo de Volley Decision Lab"></a>
       <h3>Volley Decision Lab</h3>
-      <p>Aider un staff de volley à préparer un match, en montrant combien de ballons justifient chaque observation. Développé avec Claude, sur des données fictives.</p>
+      <p>Aider un staff de volley à préparer un match, en montrant combien de ballons justifient chaque observation. Pour l’instant, les données sont fictives.</p>
       <p><b>En développement</b> · <a href="https://parzival-data.github.io/parzival-data/#volley">À essayer sur mon site</a></p>
     </td>
   </tr>
@@ -79,9 +79,11 @@ Je m’intéresse d’abord à la robustesse et aux garanties statistiques des m
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parzival-data/parzival-data/output/serpent-sombre.svg">
-    <img src="https://raw.githubusercontent.com/parzival-data/parzival-data/output/serpent-clair.svg" width="100%" alt="Un serpent parcourt la grille de mes contributions GitHub de l’année">
+    <img src="https://raw.githubusercontent.com/parzival-data/parzival-data/output/serpent-clair.svg" width="100%" alt="Un serpent parcourt la grille de mes contributions GitHub de l’année et croque les logos de mes projets et outils">
   </picture>
 </p>
+
+En violet, ma vraie activité. Les logos sont là pour nourrir le serpent.
 
 ## Avec quoi je travaille
 
@@ -90,6 +92,7 @@ Je m’intéresse d’abord à la robustesse et aux garanties statistiques des m
   <img src="images/outils/r.svg" width="48" height="48" alt="R" title="R">
   <img src="images/outils/ocaml.svg" width="48" height="48" alt="OCaml" title="OCaml">
   <img src="images/outils/postgresql.svg" width="48" height="48" alt="SQL avec PostgreSQL" title="SQL avec PostgreSQL">
+  <img src="images/outils/ortools.svg" width="48" height="48" alt="OR-Tools" title="OR-Tools, pour l’optimisation">
   <img src="images/outils/latex.svg" width="48" height="48" alt="LaTeX" title="LaTeX">
   <img src="images/outils/git.svg" width="48" height="48" alt="Git" title="Git">
   <img src="images/outils/github.svg" width="48" height="48" alt="GitHub" title="GitHub">
@@ -100,9 +103,9 @@ Je m’intéresse d’abord à la robustesse et aux garanties statistiques des m
   <img src="images/outils/onyxia.svg" width="48" height="48" alt="Onyxia" title="Onyxia">
 </p>
 
-Pour le calcul : OR-Tools.
+Je travaille avec des IA, dont Claude Code et Codex.
 
-**Aussi dans mes projets, développés avec Claude et Codex**
+**Aussi dans mes projets**
 
 <p>
   <img src="images/outils/rust.svg" width="48" height="48" alt="Rust" title="Rust">
