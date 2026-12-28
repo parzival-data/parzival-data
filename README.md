@@ -17,7 +17,7 @@
 
 Je suis en deuxième année à l’ENSAI, dans le parcours recherche ATPA. Je construis des outils qui rendent les maths manipulables : répartir des communes, retrouver une distribution, dessiner l’enveloppe d’une forme.
 
-Les maths appliquées, c’est comme les maths pures, mais avec des données qui refusent de vérifier les hypothèses.
+Les maths appliquées, c’est comme les maths pures, mais avec des données qui refusent de vérifier les hypothèses. Ça reste quand même des maths. Presque sûrement.
 
 ## Projets
 
