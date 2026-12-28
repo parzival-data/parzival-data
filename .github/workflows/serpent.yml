@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/serpent.yml"]
+    paths: [".github/workflows/serpent.yml", ".github/serpent.py", "images/logos/**"]
 
 permissions:
   contents: write
@@ -20,12 +20,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/serpent-clair.svg?color_snake=#ff874d&color_dots=#ebe6fb,#cbb9f5,#a487ea,#6f4fd0,#2a1a6e
-            dist/serpent-sombre.svg?color_snake=#ff874d&color_dots=#221a45,#4a3a9a,#6f5ad0,#9d89ee,#d9ccff
+          persist-credentials: false
+      - name: Dessiner
+        env:
+          JETON: ${{ github.token }}
+        run: python3 .github/serpent.py "$GITHUB_REPOSITORY_OWNER" dist
       - name: Publier les images
         env:
           JETON: ${{ github.token }}
