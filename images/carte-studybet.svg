@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300"><style>.j{transform-origin:320px 240px;animation:j 3.6s ease-in-out infinite}@keyframes j{0%,100%{transform:rotate(-7deg)}25%{transform:translateY(-12px)}50%{transform:rotate(7deg)}75%{transform:translateY(-12px)}}.o{transform-origin:320px 272px;animation:o 1.8s ease-in-out infinite}@keyframes o{0%,100%{transform:none}50%{transform:scale(.8)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><clipPath id="cadre"><rect width="640" height="300" rx="14"/></clipPath><g clip-path="url(#cadre)"><rect width="640" height="300" fill="#0f0e36"/><ellipse class="o" cx="320" cy="272" rx="70" ry="9" fill="#ff2e9a" opacity=".35"/><g class="j"><svg x="215" y="30" width="210" height="210" viewBox="0 0 128 128">
+  
+  <defs>
+    <radialGradient id="corps" cx="40%" cy="34%" r="70%">
+      <stop offset="0" stop-color="#ff7ac0"/>
+      <stop offset="0.55" stop-color="#e81f86"/>
+      <stop offset="1" stop-color="#a80f5c"/>
+    </radialGradient>
+    <linearGradient id="encart" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ff3ff"/>
+      <stop offset="1" stop-color="#00b4cc"/>
+    </linearGradient>
+  </defs>
+  
+  <ellipse cx="42" cy="112" rx="11" ry="6" fill="#1f5fd1"/>
+  <ellipse cx="86" cy="112" rx="11" ry="6" fill="#1f5fd1"/>
+  
+  <circle cx="64" cy="60" r="54" fill="url(#corps)"/>
+  <circle cx="64" cy="60" r="54" fill="none" stroke="#6a1550" stroke-width="2.5" opacity="0.5"/>
+  
+  <g fill="url(#encart)" stroke="#007d8f" stroke-width="1.2">
+    <rect x="56" y="7" width="16" height="12" rx="3"/>
+    <rect x="56" y="7" width="16" height="12" rx="3" transform="rotate(45 64 60)"/>
+    <rect x="56" y="7" width="16" height="12" rx="3" transform="rotate(90 64 60)"/>
+    <rect x="56" y="7" width="16" height="12" rx="3" transform="rotate(135 64 60)"/>
+    <rect x="56" y="7" width="16" height="12" rx="3" transform="rotate(180 64 60)"/>
+    <rect x="56" y="7" width="16" height="12" rx="3" transform="rotate(225 64 60)"/>
+    <rect x="56" y="7" width="16" height="12" rx="3" transform="rotate(270 64 60)"/>
+    <rect x="56" y="7" width="16" height="12" rx="3" transform="rotate(315 64 60)"/>
+  </g>
+  
+  <ellipse cx="50" cy="40" rx="9" ry="10" fill="#fff"/>
+  <ellipse cx="78" cy="40" rx="9" ry="10" fill="#fff"/>
+  <circle cx="51.5" cy="42" r="5" fill="#1a1033"/>
+  <circle cx="79.5" cy="42" r="5" fill="#1a1033"/>
+  <circle cx="53" cy="40" r="1.8" fill="#fff"/>
+  <circle cx="81" cy="40" r="1.8" fill="#fff"/>
+  
+  <ellipse cx="38" cy="55" rx="6" ry="3.5" fill="#ff9fcf" opacity="0.85"/>
+  <ellipse cx="90" cy="55" rx="6" ry="3.5" fill="#ff9fcf" opacity="0.85"/>
+  
+  <g stroke="#5a4a7a" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M64 64 Q51 58 38 61 L38 86 Q51 83 64 89 Z" fill="#f4efe4"/>
+    <path d="M64 64 Q77 58 90 61 L90 86 Q77 83 64 89 Z" fill="#fbf7ee"/>
+  </g>
+  <g stroke="#8b7cab" stroke-width="1.6" stroke-linecap="round">
+    <path d="M43 67 L58 68 M43 72 L58 73 M43 77 L58 78"/>
+    <path d="M70 68 L85 67 M70 73 L85 72 M70 78 L85 77"/>
+  </g>
+  
+  <circle cx="36" cy="76" r="5.5" fill="#00c8e0" stroke="#007d8f" stroke-width="1.2"/>
+  <circle cx="92" cy="76" r="5.5" fill="#00c8e0" stroke="#007d8f" stroke-width="1.2"/>
+</svg></g></g></svg>
