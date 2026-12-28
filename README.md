@@ -85,4 +85,30 @@ Je m’intéresse d’abord à la robustesse et aux garanties statistiques des m
 
 ## Avec quoi je travaille
 
-`Python` `R` `SQL` `OCaml` `OR-Tools` `LaTeX` `Git` `Claude Code` `Codex`
+<p>
+  <img src="images/outils/python.svg" width="48" height="48" alt="Python" title="Python">
+  <img src="images/outils/r.svg" width="48" height="48" alt="R" title="R">
+  <img src="images/outils/ocaml.svg" width="48" height="48" alt="OCaml" title="OCaml">
+  <img src="images/outils/postgresql.svg" width="48" height="48" alt="SQL avec PostgreSQL" title="SQL avec PostgreSQL">
+  <img src="images/outils/latex.svg" width="48" height="48" alt="LaTeX" title="LaTeX">
+  <img src="images/outils/git.svg" width="48" height="48" alt="Git" title="Git">
+  <img src="images/outils/github.svg" width="48" height="48" alt="GitHub" title="GitHub">
+</p>
+
+Pour le calcul : OR-Tools. Avec les IA : Claude Code et Codex.
+
+**Aussi dans mes projets, développés avec Claude et Codex**
+
+<p>
+  <img src="images/outils/rust.svg" width="48" height="48" alt="Rust" title="Rust">
+  <img src="images/outils/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript">
+  <img src="images/outils/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript">
+  <img src="images/outils/java.svg" width="48" height="48" alt="Java" title="Java">
+  <img src="images/outils/react.svg" width="48" height="48" alt="React" title="React">
+  <img src="images/outils/threejs.svg" width="48" height="48" alt="Three.js" title="Three.js">
+  <img src="images/outils/nodejs.svg" width="48" height="48" alt="Node.js" title="Node.js">
+  <img src="images/outils/vite.svg" width="48" height="48" alt="Vite" title="Vite">
+  <img src="images/outils/html.svg" width="48" height="48" alt="HTML" title="HTML">
+  <img src="images/outils/css.svg" width="48" height="48" alt="CSS" title="CSS">
+  <img src="images/outils/docker.svg" width="48" height="48" alt="Docker" title="Docker">
+</p>
