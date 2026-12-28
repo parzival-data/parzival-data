@@ -82,11 +82,11 @@ Je suis aussi ouvert à un stage en mathématiques théoriques : probabilités, 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parzival-data/parzival-data/output/serpent-sombre.svg">
-    <img src="https://raw.githubusercontent.com/parzival-data/parzival-data/output/serpent-clair.svg" width="100%" alt="Un serpent parcourt la grille de mes contributions GitHub de l’année et croque les logos de mes projets et outils">
+    <img src="https://raw.githubusercontent.com/parzival-data/parzival-data/output/serpent-clair.svg" width="100%" alt="Un serpent parcourt la grille de mes contributions GitHub de l’année et grossit à chaque contribution">
   </picture>
 </p>
 
-En violet, ma vraie activité. Les logos sont là pour nourrir le serpent.
+En violet, ma vraie activité : chaque contribution fait grossir le serpent, et s’il y en a trop, il casse tout. Les logos, il les mange par gourmandise, ça ne compte pas.
 
 ## Avec quoi je travaille
 
