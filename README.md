@@ -97,6 +97,7 @@ Je m’intéresse d’abord à la robustesse et aux garanties statistiques des m
   <img src="images/outils/codex.svg" width="48" height="48" alt="Codex" title="Codex">
   <img src="images/outils/mistral.svg" width="48" height="48" alt="Mistral" title="Mistral">
   <img src="images/outils/qwen.svg" width="48" height="48" alt="Qwen" title="Qwen">
+  <img src="images/outils/onyxia.svg" width="48" height="48" alt="Onyxia" title="Onyxia">
 </p>
 
 Pour le calcul : OR-Tools.
