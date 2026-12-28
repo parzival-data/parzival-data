@@ -70,6 +70,15 @@ Et bientôt **Socle**, à venir.
 
 Je m’intéresse d’abord à la robustesse et aux garanties statistiques des modèles d’IA. L’IA explicable, l’IA frugale, la confidentialité des données et l’orchestration des modèles de langage m’attirent aussi. Je reste ouvert à d’autres sujets.
 
+## Mon activité sur GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parzival-data/parzival-data/output/serpent-sombre.svg">
+    <img src="https://raw.githubusercontent.com/parzival-data/parzival-data/output/serpent-clair.svg" width="100%" alt="Un serpent parcourt la grille de mes contributions GitHub de l’année">
+  </picture>
+</p>
+
 ## Avec quoi je travaille
 
 `Python` `R` `SQL` `OCaml` `OR-Tools` `LaTeX` `Git` `Claude Code` `Codex`
