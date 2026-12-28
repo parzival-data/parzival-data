@@ -6,6 +6,8 @@
 </p>
 
 <p align="center">
+  <a href="https://parzival-data.github.io/parzival-data/"><img src="images/bouton-site.svg" height="44" alt="Mon site"></a>
+  &nbsp;
   <a href="#stage"><img src="images/bouton-stage.svg" height="44" alt="Je cherche un stage de recherche en IA de 3 mois"></a>
   &nbsp;
   <a href="https://fr.linkedin.com/in/timo-nogier-5b0715268"><img src="images/bouton-linkedin.svg" height="44" alt="LinkedIn"></a>
@@ -36,30 +38,30 @@ Je sais, ce ne sont « que » des maths appliquées. Mais ça reste des maths, e
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-atpa-fixe.svg"><img src="images/carte-atpa.svg" width="100%" alt="Trois densités de la loi de Burr XII"></picture>
+      <a href="https://parzival-data.github.io/parzival-data/#atpa"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-atpa-fixe.svg"><img src="images/carte-atpa.svg" width="100%" alt="Trois densités de la loi de Burr XII"></picture></a>
       <h3>Niveaux de vie, projet ATPA</h3>
       <p>Reconstruire toute une distribution à partir de quelques statistiques publiées. L’étude de la loi de Burr XII est faite, l’estimation vient ensuite.</p>
-      <p><b>Recherche en cours</b> · dépôt privé</p>
+      <p><b>Recherche en cours</b> · <a href="https://parzival-data.github.io/parzival-data/#atpa">À essayer sur mon site</a></p>
     </td>
     <td width="50%" valign="top">
-      <picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-tipe-fixe.svg"><img src="images/carte-tipe.svg" width="100%" alt="Enveloppe d’une courbe de neuf points"></picture>
+      <a href="https://parzival-data.github.io/parzival-data/#tipe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-tipe-fixe.svg"><img src="images/carte-tipe.svg" width="100%" alt="Enveloppe d’une courbe de neuf points"></picture></a>
       <h3>Enveloppes, mon TIPE</h3>
       <p>Autour de chaque point, un disque va jusqu’au point le plus éloigné. Leur réunion forme l’enveloppe, animée en haut de cette page. Construction d’Antoine Durdek, avec une contribution de Marc Petel.</p>
-      <p><b>Oral 2025, prolongé depuis</b> · dépôt privé</p>
+      <p><b>Oral 2025, prolongé depuis</b> · <a href="https://parzival-data.github.io/parzival-data/#tipe">À essayer sur mon site</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="images/carte-studybet.svg" width="100%" alt="Logo de StudyBet">
+      <a href="https://parzival-data.github.io/parzival-data/#studybet"><img src="images/carte-studybet.svg" width="100%" alt="Logo de StudyBet"></a>
       <h3>StudyBet</h3>
       <p>Parier entre amis sur ses révisions, avec des points fictifs. Né en 24 h au hackathon de l’ENSAI, dans une équipe de quatre. J’en suis le principal développeur.</p>
-      <p><b>En cours</b> · dépôt privé</p>
+      <p><b>En cours</b> · <a href="https://parzival-data.github.io/parzival-data/#studybet">À essayer sur mon site</a></p>
     </td>
     <td width="50%" valign="top">
-      <img src="images/carte-volley.svg" width="100%" alt="Logo de Volley Decision Lab">
+      <a href="https://parzival-data.github.io/parzival-data/#volley"><img src="images/carte-volley.svg" width="100%" alt="Logo de Volley Decision Lab"></a>
       <h3>Volley Decision Lab</h3>
       <p>Aider un staff de volley à préparer un match, en montrant combien de ballons justifient chaque observation. Développé avec Claude, sur des données fictives.</p>
-      <p><b>En développement</b> · dépôt privé</p>
+      <p><b>En développement</b> · <a href="https://parzival-data.github.io/parzival-data/#volley">À essayer sur mon site</a></p>
     </td>
   </tr>
 </table>
