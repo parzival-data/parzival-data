@@ -15,7 +15,7 @@
 
 ## Qui je suis
 
-Je suis en deuxième année à l’ENSAI, dans le parcours recherche ATPA. Je construis des outils qui rendent les maths manipulables : répartir des communes, retrouver une distribution, dessiner l’enveloppe d’une forme.
+Je suis en deuxième année à l’ENSAI, dans le parcours recherche ATPA. 
 
 « Les derniers problèmes qui s’étaient encore posés en maths avaient été résolus », assurait à Grothendieck son prof de calcul. Je cherche un stage avant que l’IA ne lui donne raison.<br>
 <sub>Alexandre Grothendieck, <i>Récoltes et Semailles</i>, 2.1, « La magie des choses ».</sub>
