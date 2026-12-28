@@ -1,0 +1,38 @@
+# Cherche chaque nuit les pages publiques de Timo et range leur liste dans la branche « pages ».
+name: Pages publiques
+
+on:
+  schedule:
+    - cron: "41 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pages.yml", ".github/pages.mjs", "docs/pages-en-plus.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-publiques
+
+jobs:
+  lister:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Dresser la liste
+        env:
+          JETON: ${{ github.token }}
+        run: node .github/pages.mjs
+      - name: Ranger la liste
+        env:
+          JETON: ${{ github.token }}
+        run: |
+          cd sortie
+          git init -q -b pages
+          git add pages.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Mettre à jour la liste des pages"
+          git push -q -f "https://x-access-token:${JETON}@github.com/${GITHUB_REPOSITORY}.git" pages
