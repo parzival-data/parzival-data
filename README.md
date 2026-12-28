@@ -86,8 +86,6 @@ Je suis aussi ouvert à un stage en mathématiques théoriques : probabilités, 
   </picture>
 </p>
 
-En violet, ma vraie activité : chaque contribution fait grossir le serpent, et s’il y en a trop, il casse tout. Les logos, il les mange par gourmandise, ça ne compte pas.
-
 ## Avec quoi je travaille
 
 <p>
