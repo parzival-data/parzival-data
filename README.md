@@ -72,7 +72,9 @@ Et bientôt **Socle**, à venir.
 
 > **Trois mois, à Rennes ou dans ses environs.** [Me contacter sur LinkedIn](https://fr.linkedin.com/in/timo-nogier-5b0715268).
 
-Je m’intéresse d’abord à la robustesse et aux garanties statistiques des modèles d’IA. L’IA explicable, l’IA frugale, la confidentialité des données et l’orchestration des modèles de langage m’attirent aussi. Je reste ouvert à d’autres sujets.
+Je m’intéresse d’abord à la robustesse et aux garanties statistiques des modèles d’IA. L’IA explicable, l’IA frugale, la confidentialité des données et l’orchestration des modèles de langage m’attirent aussi.
+
+Je suis aussi ouvert à un stage en mathématiques théoriques : probabilités, théorie de la mesure, optimisation, transport optimal.
 
 ## Mon activité sur GitHub
 
