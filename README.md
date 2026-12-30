@@ -22,21 +22,26 @@ Je suis en deuxième année à l’ENSAI, dans le parcours recherche ATPA.
 
 ## Projets
 
+<!-- projets-publics : écrit par .github/projets.mjs, ne pas modifier ici -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/parzival-data/memoire-ia"><img src="images/carte-memoire.svg" width="100%" alt="Logo de Mémoire IA"></a>
+      <a href="https://github.com/parzival-data/memoire-ia"><img src="images/carte-memoire-ia.svg" width="100%" alt="Logo de Mémoire IA"></a>
       <h3>Mémoire IA</h3>
       <p>Une mémoire de projet en Markdown pour Claude, Codex et les autres IA. Quand une décision change, elle signale les notes à relire.</p>
-      <p><b>Version 0.5, à l’essai</b> · <a href="https://github.com/parzival-data/memoire-ia">Code public</a></p>
+      <p><b>Expérimental, version 0.13.0</b> · <a href="https://github.com/parzival-data/memoire-ia">Code public</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://parzival-data.github.io/ear-formations-cc/"><img src="images/carte-formations.svg" width="100%" alt="Communes reliées à trois lieux de formation, exemple inventé"></a>
+      <a href="https://parzival-data.github.io/ear-formations-cc/"><img src="images/carte-ear-formations-cc.svg" width="100%" alt="Communes reliées à trois lieux de formation, exemple inventé"></a>
       <h3>Formations du recensement</h3>
       <p>Où former les coordonnateurs communaux pour réduire leurs trajets ? Un outil d’optimisation conçu pendant mon stage à l’Insee, avec Python et OR-Tools.</p>
       <p><b>Stage 2026</b> · <a href="https://parzival-data.github.io/ear-formations-cc/">Ouvrir l’outil</a> · <a href="https://github.com/parzival-data/ear-formations-cc">Code public</a></p>
     </td>
   </tr>
+</table>
+<!-- /projets-publics -->
+
+<table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://parzival-data.github.io/parzival-data/#atpa"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-atpa-fixe.svg"><img src="images/carte-atpa.svg" width="100%" alt="Trois densités de la loi de Burr XII"></picture></a>
