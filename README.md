@@ -11,6 +11,10 @@
   <a href="https://fr.linkedin.com/in/timo-nogier-5b0715268"><img src="images/bouton-linkedin.svg" height="44" alt="LinkedIn"></a>
 </p>
 
+<p align="center">
+  <b>Mon CV</b> : <a href="docs/CV_Timo_Nogier_FR.pdf">en français</a> · <a href="docs/CV_Timo_Nogier_EN.pdf">en anglais</a>
+</p>
+
 ## Qui je suis
 
 Je suis en deuxième année à l’ENSAI, dans le parcours recherche ATPA. 
@@ -65,16 +69,11 @@ Je suis en deuxième année à l’ENSAI, dans le parcours recherche ATPA.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="images/carte-studybet.svg" width="100%" alt="Logo de StudyBet">
+    <td colspan="2" align="center">
+      <img src="images/carte-studybet.svg" width="50%" alt="Logo de StudyBet">
       <h3>StudyBet</h3>
       <p>Parier entre amis sur ses révisions, avec des points fictifs. Né en 24 h au hackathon de l’ENSAI, dans une équipe de quatre. J’en suis le principal développeur.</p>
       <p><b>En cours</b></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>llm-benchmark-stats</h3>
-      <p>Comparaison statistique de modèles de langage, avec marges d'erreur</p>
-      <p><a href="https://github.com/parzival-data/llm-benchmark-stats">Code public</a></p>
     </td>
   </tr>
 </table>

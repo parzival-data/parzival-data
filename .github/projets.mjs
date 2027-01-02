@@ -4,6 +4,7 @@
 // {version} devient le numéro de la dernière version publiée. "afficher": false retire le projet de la page.
 // Un projet dont le dépôt est privé se présente à la main dans .github/cartes.json, qui donne aussi l'ordre.
 // Un nouveau projet public s'ajoute seul, à la fin. Sans fiche, il apparaît avec son nom et sa description GitHub.
+// Un projet nommé dans "en_attente" (.github/cartes.json) n'apparaît que lorsqu'il a sa fiche.
 // L'image est images/carte-<nom>.svg, et carte-<nom>-fixe.svg sans animation s'il existe.
 // Seuls les dépôts publics sont lus. À la moindre erreur, README.md reste tel quel.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -33,7 +34,7 @@ function verifier(nom, f) {
 async function carte(d) {
   const fichier = await lire(`/repos/${COMPTE}/${d.name}/contents/.github/profil.json`, true);
   const fiche = fichier && JSON.parse(Buffer.from(fichier.content, 'base64').toString('utf8'));
-  if (fiche?.afficher === false) return null;
+  if (fiche?.afficher === false || (!fiche && main.en_attente?.includes(d.name))) return null;
   if (fiche) verifier(d.name, fiche);
   const { titre = d.name, description = d.description ?? '', alt, liens } = fiche ?? {};
   let etat = fiche?.etat ?? '';

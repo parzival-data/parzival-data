@@ -8,6 +8,9 @@
     "tipe",
     "studybet"
   ],
+  "en_attente": [
+    "llm-benchmark-stats"
+  ],
   "cartes": {
     "harness": {
       "titre": "Mon harness pour agents IA",
