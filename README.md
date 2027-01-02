@@ -114,7 +114,6 @@ Je suis aussi ouvert à un stage en mathématiques théoriques : probabilités, 
   <img src="images/outils/onyxia.svg" width="48" height="48" alt="Onyxia" title="Onyxia">
 </p>
 
-Je travaille avec des IA, dont Claude Code et Codex.
 
 **Aussi dans mes projets**
 
