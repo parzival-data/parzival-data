@@ -22,57 +22,66 @@ Je suis en deuxième année à l’ENSAI, dans le parcours recherche ATPA.
 
 ## Projets
 
-<!-- projets-publics : écrit par .github/projets.mjs, ne pas modifier ici -->
+<!-- projets : écrit par .github/projets.mjs, ne pas modifier ici -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/parzival-data/memoire-ia"><img src="images/carte-memoire-ia.svg" width="100%" alt="Logo de Mémoire IA"></a>
-      <h3>Mémoire IA</h3>
-      <p>Une mémoire de projet en Markdown pour Claude, Codex et les autres IA. Quand une décision change, elle signale les notes à relire.</p>
-      <p><b>Expérimental, version 0.13.0</b> · <a href="https://github.com/parzival-data/memoire-ia">Code public</a></p>
+      <a href="https://github.com/parzival-data/parzival-data/blob/main/harness.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-harness-fixe.svg"><img src="images/carte-harness.svg" width="100%" alt="Des projets cloisonnés vus en volume, chacun avec son agent ; quelques liens ouverts en relient certains, en orange"></picture></a>
+      <h3>Mon harness pour agents IA</h3>
+      <p>Une consigne, une IA peut l’oublier. Un programme, non. Dans mon harness, chaque agent reste enfermé dans son projet : il ne voit que ce que je lui ouvre, et rien ne part sans mon accord. Il accepte des agents de plusieurs fournisseurs, pour ne dépendre d’aucun.</p>
+      <p><b>Premières briques en service</b> · <a href="https://github.com/parzival-data/parzival-data/blob/main/harness.md">Comment ça marche</a></p>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/parzival-data/memoire-ia/blob/main/mesures/README.fr.md"><img src="images/carte-memoire-ia.svg" width="100%" alt="Logo de Mémoire IA barré d’un ruban jaune et noir : projet arrêté"></a>
+      <h3>Mémoire IA</h3>
+      <p>Relier les notes de plusieurs projets pour que des IA s’y retrouvent. Dans mes tests, l’outil n’a pas fait mieux que de simples notes et une bonne consigne. Je l’ai donc arrêté, au profit de mon harness.</p>
+      <p><b>Arrêté</b> · <a href="https://github.com/parzival-data/memoire-ia/blob/main/mesures/README.fr.md">Mes mesures</a> · <a href="https://github.com/parzival-data/memoire-ia">Code public</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://parzival-data.github.io/ear-formations-cc/"><img src="images/carte-ear-formations-cc.svg" width="100%" alt="Communes reliées à trois lieux de formation, exemple inventé"></a>
       <h3>Formations du recensement</h3>
       <p>Où former les coordonnateurs communaux pour réduire leurs trajets ? Un outil d’optimisation conçu pendant mon stage à l’Insee, avec Python et OR-Tools.</p>
       <p><b>Stage 2026</b> · <a href="https://parzival-data.github.io/ear-formations-cc/">Ouvrir l’outil</a> · <a href="https://github.com/parzival-data/ear-formations-cc">Code public</a></p>
     </td>
-  </tr>
-</table>
-<!-- /projets-publics -->
-
-<table>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://parzival-data.github.io/parzival-data/#atpa"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-atpa-fixe.svg"><img src="images/carte-atpa.svg" width="100%" alt="Trois densités de la loi de Burr XII"></picture></a>
       <h3>Niveaux de vie, projet ATPA</h3>
       <p>Reconstruire toute une distribution à partir de quelques statistiques publiées. L’étude de la loi de Burr XII est faite, l’estimation vient ensuite.</p>
       <p><b>Recherche en cours</b> · <a href="https://parzival-data.github.io/parzival-data/#atpa">À essayer sur mon site</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://parzival-data.github.io/parzival-data/#tipe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-tipe-fixe.svg"><img src="images/carte-tipe.svg" width="100%" alt="Enveloppe d’une courbe de neuf points"></picture></a>
       <h3>Enveloppes, mon TIPE</h3>
       <p>Autour de chaque point, un disque va jusqu’au point le plus éloigné. Leur réunion forme l’enveloppe, animée en haut de cette page. Construction d’Antoine Durdek, avec une contribution de Marc Petel.</p>
       <p><b>Oral 2025, prolongé depuis</b> · <a href="https://parzival-data.github.io/parzival-data/#tipe">À essayer sur mon site</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://parzival-data.github.io/parzival-data/#studybet"><img src="images/carte-studybet.svg" width="100%" alt="Logo de StudyBet"></a>
       <h3>StudyBet</h3>
       <p>Parier entre amis sur ses révisions, avec des points fictifs. Né en 24 h au hackathon de l’ENSAI, dans une équipe de quatre. J’en suis le principal développeur.</p>
       <p><b>En cours</b> · <a href="https://parzival-data.github.io/parzival-data/#studybet">À essayer sur mon site</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://parzival-data.github.io/parzival-data/#volley"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-volley-fixe.svg"><img src="images/carte-volley.svg" width="100%" alt="Logo de Volley Decision Lab"></picture></a>
       <h3>Volley Decision Lab</h3>
       <p>Aider un staff de volley à préparer un match, en montrant combien de ballons justifient chaque observation. Pour l’instant, les données sont fictives.</p>
       <p><b>En développement</b> · <a href="https://parzival-data.github.io/parzival-data/#volley">À essayer sur mon site</a></p>
     </td>
+    <td width="50%" valign="top">
+      <img src="images/carte-socle.svg" width="100%" alt="Socle, à venir">
+      <h3>Socle</h3>
+      <p>Bientôt présenté ici.</p>
+      <p><b>À venir</b></p>
+    </td>
   </tr>
 </table>
-
-Et bientôt **Socle**, à venir.
+<!-- /projets -->
 
 <h2 id="stage">Je cherche un stage de recherche en IA</h2>
 

@@ -1,0 +1,80 @@
+{
+  "ordre": [
+    "harness",
+    "memoire-ia",
+    "ear-formations-cc",
+    "atpa",
+    "tipe",
+    "studybet",
+    "volley",
+    "socle"
+  ],
+  "cartes": {
+    "harness": {
+      "titre": "Mon harness pour agents IA",
+      "description": "Une consigne, une IA peut l’oublier. Un programme, non. Dans mon harness, chaque agent reste enfermé dans son projet : il ne voit que ce que je lui ouvre, et rien ne part sans mon accord. Il accepte des agents de plusieurs fournisseurs, pour ne dépendre d’aucun.",
+      "etat": "Premières briques en service",
+      "liens": [
+        {
+          "texte": "Comment ça marche",
+          "url": "https://github.com/parzival-data/parzival-data/blob/main/harness.md"
+        }
+      ],
+      "alt": "Des projets cloisonnés vus en volume, chacun avec son agent ; quelques liens ouverts en relient certains, en orange"
+    },
+    "atpa": {
+      "titre": "Niveaux de vie, projet ATPA",
+      "description": "Reconstruire toute une distribution à partir de quelques statistiques publiées. L’étude de la loi de Burr XII est faite, l’estimation vient ensuite.",
+      "etat": "Recherche en cours",
+      "liens": [
+        {
+          "texte": "À essayer sur mon site",
+          "url": "https://parzival-data.github.io/parzival-data/#atpa"
+        }
+      ],
+      "alt": "Trois densités de la loi de Burr XII"
+    },
+    "tipe": {
+      "titre": "Enveloppes, mon TIPE",
+      "description": "Autour de chaque point, un disque va jusqu’au point le plus éloigné. Leur réunion forme l’enveloppe, animée en haut de cette page. Construction d’Antoine Durdek, avec une contribution de Marc Petel.",
+      "etat": "Oral 2025, prolongé depuis",
+      "liens": [
+        {
+          "texte": "À essayer sur mon site",
+          "url": "https://parzival-data.github.io/parzival-data/#tipe"
+        }
+      ],
+      "alt": "Enveloppe d’une courbe de neuf points"
+    },
+    "studybet": {
+      "titre": "StudyBet",
+      "description": "Parier entre amis sur ses révisions, avec des points fictifs. Né en 24 h au hackathon de l’ENSAI, dans une équipe de quatre. J’en suis le principal développeur.",
+      "etat": "En cours",
+      "liens": [
+        {
+          "texte": "À essayer sur mon site",
+          "url": "https://parzival-data.github.io/parzival-data/#studybet"
+        }
+      ],
+      "alt": "Logo de StudyBet"
+    },
+    "volley": {
+      "titre": "Volley Decision Lab",
+      "description": "Aider un staff de volley à préparer un match, en montrant combien de ballons justifient chaque observation. Pour l’instant, les données sont fictives.",
+      "etat": "En développement",
+      "liens": [
+        {
+          "texte": "À essayer sur mon site",
+          "url": "https://parzival-data.github.io/parzival-data/#volley"
+        }
+      ],
+      "alt": "Logo de Volley Decision Lab"
+    },
+    "socle": {
+      "titre": "Socle",
+      "description": "Bientôt présenté ici.",
+      "etat": "À venir",
+      "alt": "Socle, à venir"
+    }
+  }
+}

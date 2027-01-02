@@ -1,4 +1,4 @@
-# Met à jour chaque nuit les cartes des projets publics dans README.md. N'envoie rien si rien n'a changé.
+# Met à jour chaque nuit la grille des projets dans README.md. N'envoie rien si rien n'a changé.
 name: Projets publics
 
 on:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/projets.yml", ".github/projets.mjs", "images/carte-*.svg"]
+    paths: [".github/workflows/projets.yml", ".github/projets.mjs", ".github/cartes.json", "images/carte-*.svg"]
 
 permissions:
   contents: write
