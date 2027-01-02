@@ -3,7 +3,7 @@
 // pour une page publique dont le dépôt est privé. Une page qui ne répond pas est laissée de côté.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
-const compte = process.env.GITHUB_REPOSITORY_OWNER, SECTIONS = ['tipe', 'atpa', 'ear', 'studybet', 'memoire', 'volley'];
+const compte = process.env.GITHUB_REPOSITORY_OWNER, SECTIONS = ['tipe', 'atpa', 'ear', 'studybet', 'memoire'];
 // Sinon, il suffit de donner au dépôt un sujet (topic) du nom de la section : « atpa », « tipe »…
 const CONNUS = { 'ear-formations-cc': ['ear', 'Formations du recensement'], 'memoire-ia': ['memoire', 'Mémoire IA'] };
 

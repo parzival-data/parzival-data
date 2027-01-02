@@ -66,20 +66,6 @@ Je suis en deuxième année à l’ENSAI, dans le parcours recherche ATPA.
       <p><b>En cours</b> · <a href="https://parzival-data.github.io/parzival-data/#studybet">À essayer sur mon site</a></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://parzival-data.github.io/parzival-data/#volley"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-volley-fixe.svg"><img src="images/carte-volley.svg" width="100%" alt="Logo de Volley Decision Lab"></picture></a>
-      <h3>Volley Decision Lab</h3>
-      <p>Aider un staff de volley à préparer un match, en montrant combien de ballons justifient chaque observation. Pour l’instant, les données sont fictives.</p>
-      <p><b>En développement</b> · <a href="https://parzival-data.github.io/parzival-data/#volley">À essayer sur mon site</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="images/carte-socle.svg" width="100%" alt="Socle, à venir">
-      <h3>Socle</h3>
-      <p>Bientôt présenté ici.</p>
-      <p><b>À venir</b></p>
-    </td>
-  </tr>
 </table>
 <!-- /projets -->
 

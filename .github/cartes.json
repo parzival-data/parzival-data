@@ -5,9 +5,7 @@
     "ear-formations-cc",
     "atpa",
     "tipe",
-    "studybet",
-    "volley",
-    "socle"
+    "studybet"
   ],
   "cartes": {
     "harness": {
@@ -57,24 +55,6 @@
         }
       ],
       "alt": "Logo de StudyBet"
-    },
-    "volley": {
-      "titre": "Volley Decision Lab",
-      "description": "Aider un staff de volley à préparer un match, en montrant combien de ballons justifient chaque observation. Pour l’instant, les données sont fictives.",
-      "etat": "En développement",
-      "liens": [
-        {
-          "texte": "À essayer sur mon site",
-          "url": "https://parzival-data.github.io/parzival-data/#volley"
-        }
-      ],
-      "alt": "Logo de Volley Decision Lab"
-    },
-    "socle": {
-      "titre": "Socle",
-      "description": "Bientôt présenté ici.",
-      "etat": "À venir",
-      "alt": "Socle, à venir"
     }
   }
 }
