@@ -107,7 +107,7 @@ Je suis aussi ouvert à un stage en mathématiques théoriques : probabilités, 
   <img src="images/outils/github.svg" width="48" height="48" alt="GitHub" title="GitHub">
   <img src="images/outils/claudecode.svg" width="48" height="48" alt="Claude Code" title="Claude Code">
   <img src="images/outils/codex.svg" width="48" height="48" alt="Codex" title="Codex">
-  <img src="images/outils/mistral.svg" width="48" height="48" alt="Mistral" title="Mistral">
+  <img src="images/outils/deepseek.svg" width="48" height="48" alt="DeepSeek" title="DeepSeek">
   <img src="images/outils/qwen.svg" width="48" height="48" alt="Qwen" title="Qwen">
   <img src="images/outils/onyxia.svg" width="48" height="48" alt="Onyxia" title="Onyxia">
 </p>

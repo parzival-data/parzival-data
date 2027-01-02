@@ -59,7 +59,7 @@
     },
     "pisa": {
       "titre": "Écrans et résultats scolaires",
-      "description": "Les écrans font-ils baisser les résultats scolaires ? Dans une base de 610 054 élèves (enquête PISA 2022), le score varie de 49 points selon le temps d’écran, mais de 123 selon le milieu social. Ce sont des liens, pas des causes. Projet à quatre, en R : j’ai construit des indices et des graphiques.",
+      "description": "Les écrans font-ils baisser les résultats scolaires ? Dans une base de 610 054 élèves (enquête PISA 2022), le score varie de 49 points selon le temps d’écran, mais de 123 selon le milieu social. Ce sont des liens, pas des causes. Projet à quatre, en R : j’ai construit des indices, des graphiques et rédigé le rapport.",
       "etat": "Projet statistique de 1A, 2026",
       "alt": "Score moyen PISA 2022 par quart d’élèves : 49 points d’écart selon le temps d’écran, 123 selon le milieu social. Données : OCDE"
     }
