@@ -75,6 +75,8 @@ for (const [nom, f] of Object.entries(main.cartes)) { verifier(nom, f); trouvees
 const noms = [...main.ordre.filter(n => trouvees.has(n)), ...[...trouvees.keys()].filter(n => !main.ordre.includes(n))];
 const cartes = noms.map(n => trouvees.get(n));
 
+// Un nombre impair de cases : la dernière se centre, pour ne pas laisser de trou.
+if (cartes.length % 2) cartes.push(cartes.pop().replace('<td width="50%" valign="top">', '<td colspan="2" align="center">').replace('width="100%"', 'width="50%"'));
 const lignes = [];
 for (let i = 0; i < cartes.length; i += 2) lignes.push(`  <tr>\n${cartes.slice(i, i + 2).join('\n')}\n  </tr>`);
 const readme = readFileSync('README.md', 'utf8'), a = readme.indexOf(DEBUT), b = readme.indexOf(FIN);
