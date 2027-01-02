@@ -71,7 +71,7 @@ Ce projet fait suite à [Mémoire IA](https://github.com/parzival-data/memoire-i
 
 Le même principe, dans un projet à part : chercher des failles de manière autonome dans du code open source, pour le bug bounty responsable. Commencé en janvier 2027.
 
-L’idée est née d’un cas réel, avant ce projet. Après une vérification formelle de la règle centrale de mon programme, j’ai testé une bibliothèque logicielle qu’il utilisait, et j’y ai découvert une faille. Le harness lui-même **n’a encore cherché ni trouvé aucune faille**.
+L’idée est née d’un cas réel, avant ce projet. Après une vérification formelle de la règle centrale de mon programme, j’ai testé une bibliothèque logicielle qu’il utilisait, et j’y ai découvert une faille. Le harness lui-même **n’a encore cherché ni trouvé aucune faille vu qu'il est en construction et qu'il demande des LLM abliterated (donc de la puissance de calcul 💵 💵)**.
 
 L’IA produit facilement des rapports de failles convaincants mais faux. Ils font perdre du temps aux mainteneurs, et des programmes ont suspendu leurs primes à cause d’eux. Ce qui est rare, ce n’est pas l’idée de faille, c’est la preuve. Ici, une hypothèse sans preuve reproductible est rejetée, avec la raison, et le nombre d’envois est volontairement plafonné.
 
