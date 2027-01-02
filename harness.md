@@ -51,7 +51,7 @@ Les trois briques en service sont écrites en Rust.
 ## Ce qui le distingue
 
 - **Plusieurs fournisseurs, les mêmes règles.** Je n’ai trouvé nulle part, tel quel, des agents de plusieurs fournisseurs enfermés selon les droits de chaque projet. C’est ce que je construis. Les vrais travaux sont faits avec un seul pour l’instant.
-- **Une règle prouvée.** La règle des accès est démontrée avec Dafny, un langage de preuve. Le programme est ensuite comparé à cette règle sur des milliers de cas tirés au hasard. Le programme entier, lui, est testé, pas prouvé.
+- **Une règle prouvée.** La règle des accès est démontrée par **vérification formelle**, avec Dafny, un langage de preuve. Le programme est ensuite comparé à cette règle sur des milliers de cas tirés au hasard. Le programme entier, lui, est testé, pas prouvé.
 - **Des choix mesurés.** Avant de construire une équipe d’agents, j’ai comparé trois façons de faire : un agent seul, un agent relu, une équipe. 180 essais, sur 20 tâches inventées, avec un modèle ouvert et une règle de décision écrite d’avance. Face à l’agent seul, l’équipe n’a montré aucun gain prouvé et coûtait 1,5 fois plus par réussite. Je garde donc un seul agent par défaut.
 - **Moins de pièces.** Je reprends ce qui existe quand c’est bon. Chaque brique doit servir sur un vrai projet avant la suivante.
 
@@ -71,7 +71,7 @@ Ce projet fait suite à [Mémoire IA](https://github.com/parzival-data/memoire-i
 
 Le même principe, dans un projet à part : chercher des failles dans du code open source, pour le bug bounty responsable. Commencé en janvier 2027.
 
-L’idée est née d’un cas réel, avant ce projet. Après avoir vérifié mon propre programme par une approche théorique, j’ai testé une bibliothèque logicielle qu’il utilisait, et j’y ai découvert une faille. Le harness lui-même **n’a encore cherché ni trouvé aucune faille**.
+L’idée est née d’un cas réel, avant ce projet. Après une vérification formelle de la règle centrale de mon programme, j’ai testé une bibliothèque logicielle qu’il utilisait, et j’y ai découvert une faille. Le harness lui-même **n’a encore cherché ni trouvé aucune faille**.
 
 L’IA produit facilement des rapports de failles convaincants mais faux. Ils font perdre du temps aux mainteneurs, et des programmes ont suspendu leurs primes à cause d’eux. Ce qui est rare, ce n’est pas l’idée de faille, c’est la preuve. Ici, une hypothèse sans preuve reproductible est rejetée, avec la raison, et le nombre d’envois est volontairement plafonné.
 

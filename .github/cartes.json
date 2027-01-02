@@ -12,7 +12,7 @@
   "cartes": {
     "harness": {
       "titre": "Mon harness pour agents IA",
-      "description": "Une consigne, une IA peut l’oublier. Un programme, non. Dans mon harness, chaque agent reste enfermé dans son projet : il ne voit que ce que je lui ouvre, et rien ne part sans mon accord. Il accepte des agents de plusieurs fournisseurs, pour ne dépendre d’aucun.",
+      "description": "Une consigne, une IA peut l’oublier. Un programme, non. Dans mon harness, chaque agent reste enfermé dans son projet : il ne voit que ce que je lui ouvre, et rien ne part sans mon accord. Il accepte des agents de plusieurs fournisseurs, pour ne dépendre d’aucun. La règle des accès est prouvée par vérification formelle.",
       "etat": "Premières briques en service",
       "liens": [
         {
