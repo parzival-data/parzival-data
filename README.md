@@ -56,7 +56,7 @@ Je suis en deuxième année à l’ENSAI, dans le parcours recherche ATPA.
     <td width="50%" valign="top">
       <img src="images/carte-pisa.svg" width="100%" alt="Score moyen PISA 2022 par quart d’élèves : 49 points d’écart selon le temps d’écran, 123 selon le milieu social. Données : OCDE">
       <h3>Écrans et résultats scolaires</h3>
-      <p>Les écrans font-ils baisser les résultats scolaires ? Dans une base de 610 054 élèves (enquête PISA 2022), le score varie de 49 points selon le temps d’écran, mais de 123 selon le milieu social. Ce sont des liens, pas des causes. Projet à quatre, en R : j’ai construit des indices et des graphiques.</p>
+      <p>Les écrans font-ils baisser les résultats scolaires ? Dans une base de 610 054 élèves (enquête PISA 2022), le score varie de 49 points selon le temps d’écran, mais de 123 selon le milieu social. Ce sont des liens, pas des causes. Projet à quatre, en R : j’ai construit des indices, des graphiques et rédigé le rapport.</p>
       <p><b>Projet statistique de 1A, 2026</b></p>
     </td>
     <td width="50%" valign="top">
