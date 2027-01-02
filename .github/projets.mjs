@@ -23,7 +23,7 @@ const propre = t => String(t).replace(/\s+/g, ' ').trim().replace(/[&<>"]/g, c =
 
 function verifier(nom, f) {
   const refus = m => { throw new Error(`${nom}, fiche du projet : ${m}`); };
-  for (const [champ, max] of [['titre', 60], ['description', 300], ['etat', 80], ['alt', 200]]) {
+  for (const [champ, max] of [['titre', 60], ['description', 360], ['etat', 80], ['alt', 200]]) {
     if (f[champ] === undefined && champ !== 'titre' && champ !== 'description') continue;
     if (typeof f[champ] !== 'string' || !f[champ].trim() || f[champ].length > max) refus(`« ${champ} » doit être un texte de ${max} caractères au plus`);
   }

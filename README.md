@@ -28,7 +28,7 @@ Je suis en deuxième année à l’ENSAI, dans le parcours recherche ATPA.
     <td width="50%" valign="top">
       <a href="https://github.com/parzival-data/parzival-data/blob/main/harness.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/carte-harness-fixe.svg"><img src="images/carte-harness.svg" width="100%" alt="Des projets cloisonnés vus en volume, chacun avec son agent ; quelques liens ouverts en relient certains, en orange"></picture></a>
       <h3>Mon harness pour agents IA</h3>
-      <p>Une consigne, une IA peut l’oublier. Un programme, non. Dans mon harness, chaque agent reste enfermé dans son projet : il ne voit que ce que je lui ouvre, et rien ne part sans mon accord. Il accepte des agents de plusieurs fournisseurs, pour ne dépendre d’aucun.</p>
+      <p>Une consigne, une IA peut l’oublier. Un programme, non. Dans mon harness, chaque agent reste enfermé dans son projet : il ne voit que ce que je lui ouvre, et rien ne part sans mon accord. Il accepte des agents de plusieurs fournisseurs, pour ne dépendre d’aucun. La règle des accès est prouvée par vérification formelle.</p>
       <p><b>Premières briques en service</b> · <a href="https://github.com/parzival-data/parzival-data/blob/main/harness.md">Comment ça marche</a></p>
     </td>
     <td width="50%" valign="top">
