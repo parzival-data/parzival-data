@@ -69,7 +69,7 @@ Ce projet fait suite à [Mémoire IA](https://github.com/parzival-data/memoire-i
 
 **L’IA propose, le code vérifie, un humain décide.**
 
-Le même principe, dans un projet à part : chercher des failles dans du code open source, pour le bug bounty responsable. Commencé en janvier 2027.
+Le même principe, dans un projet à part : chercher des failles de manière autonome dans du code open source, pour le bug bounty responsable. Commencé en janvier 2027.
 
 L’idée est née d’un cas réel, avant ce projet. Après une vérification formelle de la règle centrale de mon programme, j’ai testé une bibliothèque logicielle qu’il utilisait, et j’y ai découvert une faille. Le harness lui-même **n’a encore cherché ni trouvé aucune faille**.
 
